@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Home Page</title>
+
+    <!-- CSS -->
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+        }
+
+        .container {
+            width: 500px;
+            margin: 80px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        h2 {
+            margin-bottom: 10px;
+        }
+
+        p {
+            color: #555;
+        }
+
+        .btn {
+            display: inline-block;
+            margin: 15px 10px;
+            padding: 10px 20px;
+            text-decoration: none;
+            color: white;
+            border-radius: 4px;
+            font-size: 16px;
+        }
+
+        .logout {
+            background-color: #dc3545;
+        }
+
+        .logout:hover {
+            background-color: #b52a37;
+        }
+
+        .profile {
+            background-color: #007bff;
+        }
+
+        .profile:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Welcome to Home Page</h2>
+    <p>You have successfully logged in.</p>
+
+    <a href="#" class="btn profile">View Profile</a>
+    <a href="login.html" class="btn logout" onclick="logout()">Logout</a>
+</div>
+
+<!-- JavaScript -->
+<script>
+    function logout() {
+        alert("You have been logged out");
+    }
+</script>
+
+</body>
+</html>
